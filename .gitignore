@@ -1,0 +1,75 @@
+########################################
+# Spring Boot / Maven
+########################################
+
+HELP.md
+
+# Diretórios de build
+target/
+build/
+
+# Maven Wrapper (manter no repositório)
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# Permitir builds dentro de src (caso existam)
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+
+########################################
+# Eclipse / Spring Tool Suite (STS)
+########################################
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+
+########################################
+# IntelliJ IDEA
+########################################
+
+.idea/
+*.iws
+*.iml
+*.ipr
+
+
+########################################
+# NetBeans
+########################################
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+
+########################################
+# VS Code
+########################################
+
+.vscode/
+
+
+########################################
+# Logs e compilados
+########################################
+
+*.log
+*.class
+
+
+########################################
+# Arquivos sensíveis / configuração local
+########################################
+
+src/main/resources/application.properties
